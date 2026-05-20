@@ -1,0 +1,358 @@
+/* =========================
+   RESET & GLOBAL STYLES
+========================= */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+:root {
+  --bg-color: #fdf6fb;
+  --text-color: #333;
+  --primary-color: #5ecbff;
+  --secondary-color: #ff7eb6;
+  --card-color: #ffffff;
+  --border-color: #d6f0ff;
+  --shadow: 0 4px 12px rgba(0, 0, 0, 0.08);
+}
+
+body {
+  font-family: Arial, Helvetica, sans-serif;
+  background: linear-gradient(to bottom, #fdf6fb, #e6f7ff);
+  color: var(--text-color);
+  line-height: 1.6;
+}
+
+/* =========================
+   CONTAINER
+========================= */
+.container {
+  width: 90%;
+  max-width: 1100px;
+  margin: auto;
+}
+
+/* =========================
+   HEADER
+========================= */
+.site-header {
+  background: #ffffff;
+  box-shadow: var(--shadow);
+  position: sticky;
+  top: 0;
+  z-index: 1000;
+}
+
+.header-inner {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 15px 0;
+}
+
+.logo {
+  font-size: 1.8rem;
+  color: var(--secondary-color);
+  font-weight: bold;
+}
+
+.main-nav {
+  display: flex;
+  gap: 20px;
+}
+
+.main-nav a {
+  text-decoration: none;
+  color: var(--text-color);
+  font-weight: 600;
+  transition: 0.3s;
+}
+
+.main-nav a:hover {
+  color: var(--secondary-color);
+}
+
+/* =========================
+   HERO SECTION
+========================= */
+.hero {
+  min-height: 90vh;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  background: linear-gradient(to right, #87cefa, #ffb6d9);
+  color: white;
+  text-align: center;
+  padding: 50px 20px;
+}
+
+.hero-content {
+  max-width: 500px;
+}
+
+.profile-image {
+  margin-bottom: 20px;
+}
+
+.profile-pic {
+  width: 150px;
+  height: 150px;
+  border-radius: 50%;
+  border: 5px solid white;
+  object-fit: cover;
+  box-shadow: var(--shadow);
+}
+
+.hero h2 {
+  font-size: 2.7rem;
+  margin-bottom: 15px;
+}
+
+.lead {
+  font-size: 1.1rem;
+  margin-bottom: 25px;
+}
+
+/* =========================
+   BUTTON
+========================= */
+.btn {
+  display: inline-block;
+  padding: 12px 25px;
+  background: white;
+  color: var(--secondary-color);
+  border-radius: 30px;
+  text-decoration: none;
+  font-weight: bold;
+  transition: 0.3s ease;
+  box-shadow: var(--shadow);
+}
+
+.btn:hover {
+  background: #ffe4f1;
+  transform: translateY(-3px);
+}
+
+/* =========================
+   SECTIONS
+========================= */
+section {
+  padding: 70px 0;
+}
+
+section h3 {
+  font-size: 2rem;
+  margin-bottom: 25px;
+  color: var(--secondary-color);
+  text-align: center;
+}
+
+/* =========================
+   ABOUT SECTION
+========================= */
+.about-content {
+  background: rgba(255, 255, 255, 0.9);
+  padding: 25px;
+  border-radius: 15px;
+  box-shadow: var(--shadow);
+  margin-bottom: 40px;
+  border: 2px solid #d6f0ff;
+}
+
+.about-content p {
+  margin-bottom: 15px;
+}
+
+.education h4 {
+  margin-bottom: 20px;
+  color: var(--primary-color);
+}
+
+.education ul {
+  list-style: none;
+}
+
+.education li {
+  background: #ffffff;
+  padding: 20px;
+  margin-bottom: 20px;
+  border-left: 6px solid var(--secondary-color);
+  border-radius: 12px;
+  box-shadow: var(--shadow);
+}
+
+.education h5 {
+  margin-bottom: 8px;
+  font-size: 1.1rem;
+  color: var(--secondary-color);
+}
+
+/* =========================
+   SKILLS SECTION
+========================= */
+.skill-list {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+  gap: 25px;
+}
+
+.skill-category {
+  background: #ffffff;
+  padding: 25px;
+  border-radius: 15px;
+  box-shadow: var(--shadow);
+  border-top: 5px solid var(--primary-color);
+}
+
+.skill-category h4 {
+  margin-bottom: 15px;
+  color: var(--secondary-color);
+}
+
+.skill {
+  display: inline-block;
+  background: linear-gradient(to right, #87cefa, #ffc1dd);
+  color: #ffffff;
+  padding: 8px 14px;
+  border-radius: 20px;
+  margin: 5px;
+  font-size: 0.95rem;
+  font-weight: 600;
+}
+
+/* =========================
+   CONTACT SECTION
+========================= */
+.contact {
+  text-align: center;
+}
+
+.contact p {
+  margin-bottom: 20px;
+}
+
+.contact ul {
+  list-style: none;
+}
+
+.contact li {
+  margin: 12px 0;
+  font-size: 1rem;
+}
+
+.contact a {
+  color: var(--secondary-color);
+  text-decoration: none;
+  font-weight: bold;
+}
+
+.contact a:hover {
+  text-decoration: underline;
+}
+
+/* =========================
+   FOOTER
+========================= */
+.site-footer {
+  background: linear-gradient(to right, #87cefa, #ff9ecf);
+  color: white;
+  text-align: center;
+  padding: 20px 10px;
+  margin-top: 40px;
+  font-weight: 600;
+}
+
+/* =========================
+   THEME TOGGLE
+========================= */
+.theme-toggle-checkbox {
+  display: none;
+}
+
+.theme-toggle {
+  width: 50px;
+  height: 25px;
+  background: #ffd1e6;
+  display: inline-block;
+  border-radius: 20px;
+  position: relative;
+  cursor: pointer;
+  margin-right: 15px;
+}
+
+.theme-toggle::before {
+  content: "";
+  position: absolute;
+  width: 20px;
+  height: 20px;
+  background: white;
+  border-radius: 50%;
+  top: 2.5px;
+  left: 3px;
+  transition: 0.3s;
+}
+
+.theme-toggle-checkbox:checked + .theme-toggle::before {
+  transform: translateX(24px);
+}
+
+.theme-toggle-checkbox:checked + .theme-toggle {
+  background: var(--primary-color);
+}
+
+/* =========================
+   MOBILE NAVIGATION
+========================= */
+.nav-toggle-checkbox {
+  display: none;
+}
+
+.nav-toggle {
+  display: none;
+  font-size: 1.8rem;
+  cursor: pointer;
+  color: var(--secondary-color);
+}
+
+@media (max-width: 768px) {
+  .header-inner {
+    flex-wrap: wrap;
+  }
+
+  .nav-toggle {
+    display: block;
+  }
+
+  .main-nav {
+    width: 100%;
+    display: none;
+    flex-direction: column;
+    margin-top: 15px;
+    gap: 15px;
+    background: white;
+    padding: 15px;
+    border-radius: 10px;
+  }
+
+  .nav-toggle-checkbox:checked ~ .main-nav {
+    display: flex;
+  }
+
+  .hero h2 {
+    font-size: 2rem;
+  }
+
+  .profile-pic {
+    width: 120px;
+    height: 120px;
+  }
+
+  section {
+    padding: 50px 0;
+  }
+}
